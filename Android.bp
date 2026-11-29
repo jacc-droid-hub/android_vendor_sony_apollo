@@ -1,5 +1,5 @@
 /**
- * Copyright (C) 2020 The LineageOS Project
+ * Copyright (C) 2020-2026 The LineageOS Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -20,6 +20,79 @@ soong_namespace {
 }
 
 android_app_import {
+	name: "CameraAddonPermission-release",
+	owner: "sony",
+	apk: "proprietary/system/app/CameraAddonPermission-release/CameraAddonPermission-release.apk",
+	certificate: "platform",
+	dex_preopt: {
+		enabled: false,
+	},
+}
+
+android_app_import {
+	name: "CameraCommonPermission-release",
+	owner: "sony",
+	apk: "proprietary/system/app/CameraCommonPermission-release/CameraCommonPermission-release.apk",
+	certificate: "platform",
+	dex_preopt: {
+		enabled: false,
+	},
+}
+
+android_app_import {
+	name: "CameraExtensionPermission-release",
+	owner: "sony",
+	apk: "proprietary/system/app/CameraExtensionPermission-release/CameraExtensionPermission-release.apk",
+	certificate: "platform",
+	dex_preopt: {
+		enabled: false,
+	},
+}
+
+android_app_import {
+	name: "ImageProcessorPermission-release",
+	owner: "sony",
+	apk: "proprietary/system/app/ImageProcessorPermission-release/ImageProcessorPermission-release.apk",
+	certificate: "platform",
+	dex_preopt: {
+		enabled: false,
+	},
+}
+
+android_app_import {
+	name: "ArtFilterCamera-xxhdpi-release",
+	owner: "sony",
+	apk: "proprietary/system/priv-app/ArtFilterCamera-xxhdpi-release/ArtFilterCamera-xxhdpi-release.apk",
+	certificate: "platform",
+	dex_preopt: {
+		enabled: false,
+	},
+	privileged: true,
+}
+
+android_app_import {
+	name: "CameraCommon",
+	owner: "sony",
+	apk: "proprietary/system/priv-app/CameraCommon/CameraCommon.apk",
+	certificate: "platform",
+	dex_preopt: {
+		enabled: false,
+	},
+	privileged: true,
+}
+
+android_app_import {
+	name: "CameraPanorama-release",
+	owner: "sony",
+	apk: "proprietary/system/priv-app/CameraPanorama-release/CameraPanorama-release.apk",
+	certificate: "platform",
+	dex_preopt: {
+		enabled: false,
+	},
+	privileged: true,
+}
+
+android_app_import {
 	name: "HotwordEnrollmentOKGoogleWCD9340",
 	owner: "sony",
 	apk: "proprietary/system/priv-app/HotwordEnrollmentOKGoogleWCD9340/HotwordEnrollmentOKGoogleWCD9340.apk",
@@ -35,6 +108,39 @@ android_app_import {
 	owner: "sony",
 	apk: "proprietary/system/priv-app/HotwordEnrollmentXGoogleWCD9340/HotwordEnrollmentXGoogleWCD9340.apk",
 	presigned: true,
+	dex_preopt: {
+		enabled: false,
+	},
+	privileged: true,
+}
+
+android_app_import {
+	name: "SemcCameraUI-xxhdpi-release",
+	owner: "sony",
+	apk: "proprietary/system/priv-app/SemcCameraUI-xxhdpi-release/SemcCameraUI-xxhdpi-release.apk",
+	certificate: "platform",
+	dex_preopt: {
+		enabled: false,
+	},
+	privileged: true,
+}
+
+android_app_import {
+	name: "SomcMovieCreator-release",
+	owner: "sony",
+	apk: "proprietary/system/priv-app/SomcMovieCreator-release/SomcMovieCreator-release.apk",
+	certificate: "platform",
+	dex_preopt: {
+		enabled: false,
+	},
+	privileged: true,
+}
+
+android_app_import {
+	name: "SoundPhotoCamera-xxhdpi-release",
+	owner: "sony",
+	apk: "proprietary/system/priv-app/SoundPhotoCamera-xxhdpi-release/SoundPhotoCamera-xxhdpi-release.apk",
+	certificate: "platform",
 	dex_preopt: {
 		enabled: false,
 	},
